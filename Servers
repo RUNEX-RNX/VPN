@@ -14,8 +14,13 @@
 #subscription-pin: true
 #app-auto-start: 1
 #hide-settings: 1
-#announce: base64:VEdLIEBSTlh2cG4KU3VwcG9ydCBAUk5YdnBuc3VwcG9ydAoK8J+HuPCfh7QgLSDQvtCx0YXQvtC0INCx0LXQu9GL0YUg0YHQv9C40YHQutC+0LIgCuKaoSAtINGB0LDQvNGL0Lkg0LHRi9GB0YLRgNGL0Lkg0YHQtdGA0LLQtdGAIAo=
+#announce: base64:0KfRgtC+LdGC0L4g0L3QtSDRgtCw0Lo/CtCf0LjRiNC4IEBSTlh2cG5zdXBwb3J0IAo=
 #color-profile: {"backgroundGradientRotationAngle":39.21265661716461,"serverRowChevronColor":"#F3FFFDFF","buttonImageType":"light","buttonTimerColor":"#1F3D26FF","subscriptionTrafficBackgroundColor":"#00381FFF","subscriptionInfoBackgroundColor":"#007A3DFF","serverRowTitleTextColor":"#D0FFE0FF","serverRowBackgroundColor":"#024D2AFF","powerIconColor":"#055A2ACA","supportIconColor":"#F3FFF9FF","profileWebPageIconColor":"#F5FFF9FF","selectedServerRowColor":"#007B3DFF","disclosureHeaderTextColor":"#D0FFE0FF","subsHeaderColor":"#00823DFF","elipseColors":["#4DFF00CC","#B6FF00FF","#00FF88FF"],"subscriptionInfoTextColor":"#E5FFF0FF","buttonColor":"#8FFFB0FF","serverRowSubTitleTextColor":"#ADD3BCFF","topBarButtonsColor":"#FFFFFFD8","settingsControlsTintColor":"#00C36AFF","backgroundGradientColorIntensity":1,"disclosureSubHeaderTextColor":"#A4FFC899","additionalOptionsButtonColor":"#FBFFFF99","backgroundImageType":"light","backgroundColors":["#00381FFF","#00381FFF","#00522AFF","#00A64DFF","#00DD77FF"],"subHeaderButtonColor":"#BAD7C4FF","buttonTextColor":"#00220FFF"}
+
+
+
+
+
 
 
 vless://57d12cce-4775-4411-a819-7e29a9e1f3db@179.253.95.137:2053?encryption=none&security=tls&type=xhttp&sni=streamlive.portal-guard.com&fp=chrome&alpn=h2&host=streamlive.portal-guard.com&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto#%F0%9F%87%B5%F0%9F%87%B1%20%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0
